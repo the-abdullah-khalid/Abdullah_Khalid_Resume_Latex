@@ -15,12 +15,11 @@
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,pdfnewwindow]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
-\usepackage{fontawesome}
-\usepackage{hyperref}
+\usepackage{multicol}
 
 \input{glyphtounicode}
 
@@ -51,8 +50,12 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+  \vspace{2pt}\scshape\raggedright\normalsize
+}{}{0em}{}[\color{black}\titlerule\vspace{4pt}]
+
+\titlespacing*{\section}{0pt}{4pt}{1pt}
+
+\setlength{\multicolsep}{2pt}
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
@@ -68,6 +71,8 @@
 %----------HEADING----------%
 \input{src/heading}
 
+\footnotesize
+
 %-----------EDUCATION-----------%
 \input{src/education.tex}
 
@@ -76,9 +81,12 @@
 
 %-----------EXPERIENCE-----------%
 \input{src/experience}
-\input{src/honours.tex}
+
 %-----------PROJECTS-----------%
 \input{src/projects}
+
+%-----------HONOURS-----------%
+\input{src/honours.tex}
 
 %-------------------------------------------%
 \end{document}
